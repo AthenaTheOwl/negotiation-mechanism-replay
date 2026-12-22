@@ -1,8 +1,8 @@
-# Spec 0001 — Tasks
+# Spec 0001: Tasks
 
 Ordered for the first 2-3 PRs.
 
-## PR 1 — schemas and registries
+## PR 1: schemas and registries
 
 - [ ] Write `schemas/replay.schema.json` (R-NMR-002, R-NMR-003,
       R-NMR-004, R-NMR-005 as nested defs).
@@ -16,7 +16,7 @@ Ordered for the first 2-3 PRs.
 - [ ] Write `examples/2026-07-procurement-EXAMPLE.md` (R-NMR-010).
 - [ ] Write `tests/test_schemas.py`.
 
-## PR 2 — redaction gate and cross-applier
+## PR 2: redaction gate and cross-applier
 
 - [ ] Write `src/replay/redactor.py` (R-NMR-008).
 - [ ] Write `src/replay/matcher.py` (R-NMR-006 tag overlap).
@@ -29,7 +29,7 @@ Ordered for the first 2-3 PRs.
 - [ ] Write `tests/test_matcher.py`.
 - [ ] Write `tests/test_render_roundtrip.py`.
 
-## PR 3 — gates and out-of-scope guard
+## PR 3: gates and out-of-scope guard
 
 - [ ] Copy `scripts/voice_lint.py` from portfolio (R-NMR-011).
 - [ ] Write `scripts/spec_check.py` (R-NMR-011).

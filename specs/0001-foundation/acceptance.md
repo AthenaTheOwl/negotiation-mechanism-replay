@@ -1,4 +1,4 @@
-# Spec 0001 — Acceptance
+# Spec 0001: Acceptance
 
 v0 is done when the following hold.
 
