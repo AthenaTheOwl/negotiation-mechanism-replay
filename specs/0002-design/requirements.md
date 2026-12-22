@@ -1,4 +1,4 @@
-# Spec 0002 - Requirements
+# Spec 0002: Requirements
 
 ## R-NMR-013 root product documents
 

@@ -1,4 +1,4 @@
-# Spec 0002 - Design Ledger
+# Spec 0002: Design Ledger
 
 ## Decisions
 

@@ -10,14 +10,14 @@ hole.
 Every negotiation leaves a residue: who optimized for what, what got revealed too
 early, where the stable move was to stall. The residue is usually lost the moment
 the call ends. This tool catches one sanitized negotiation after the fact and turns
-it into a mechanism-design report — a redacted summary, an incentive map per role,
+it into a mechanism-design report: a redacted summary, an incentive map per role,
 a ranked list of leakages, the equilibrium those leakages imply, and a set of fixes
 pointed at named portfolio repos that share the same failure surface.
 
 It is post-hoc only, and it does not trust you. The user runs the first redaction
 pass by hand, outside the repo; the gate runs the second. A file that fails the
-redaction check — deny-listed entities, currency, percentages, precise dates,
-internal codenames — is not a valid checked-in artifact. The tool also refuses any
+redaction check (deny-listed entities, currency, percentages, precise dates,
+internal codenames) is not a valid checked-in artifact. The tool also refuses any
 path under `data/raw/` or `data/private/`, so raw day-job material never has a way
 in.
 
@@ -94,17 +94,17 @@ not in the public portfolio, so there is nothing to link to. Each entry in
 fails a report whose heading for an external repo leaves the label off. A leaked urgency field is the same hole whether it's a supplier
 reading a buyer or a router forwarding a payload it shouldn't:
 
-- `agent-routing-table` —
+- `agent-routing-table`:
   handoff payloads that ship urgency before the receiving agent has a need for it.
   The signaling leak, in code.
-- `prompt-budget-ledger` —
+- `prompt-budget-ledger`:
   budget commitments recorded after the spend, so the spender and the approver never
   see the same constraint.
-- `eval-harness-lab` — grader
+- `eval-harness-lab`: grader
   reward tangled up with self-reported completion; the hidden-action surface.
 - `permission-boundary-kit`
-  — tool arguments that reveal private terms; adverse selection at the scope check.
-- `procurement-simulator` —
+  (tool arguments that reveal private terms; adverse selection at the scope check).
+- `procurement-simulator`:
   the winner's curse and holdup, modeled before a supplier is picked.
 
 The repo index lives at `config/repo_index.yaml`; the mechanism taxonomy at

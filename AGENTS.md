@@ -1,4 +1,4 @@
-# AGENTS.md — negotiation-mechanism-replay
+# AGENTS.md: negotiation-mechanism-replay
 
 Operating contract for AI agents in this repo.
 
